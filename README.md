@@ -43,6 +43,16 @@ Collaborated with team members throughout requirements analysis and system desig
 - Data Flow Diagrams (DFD)
 - Requirements Analysis and User Stories
 
+## Learning Outcomes
+
+The project provided academic practice in:
+
+- Translating user needs into functional requirements and user stories.
+- Modeling system behavior, interactions and state transitions using UML.
+- Mapping information flows between users, processes and data stores using DFDs.
+- Considering authentication, role-based access and booking validation during system design.
+- Collaborating on consistent system documentation within a team.
+
 ## Project Website
 
 [READ DER](https://read-der-system-rpfi.vercel.app/)
