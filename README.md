@@ -8,6 +8,12 @@ Kasetsart University, Sriracha Campus
 
 READ DER is an academic system analysis and design project aimed at improving group study room reservations and library service management for university students and staff.
 
+## Live Demo
+
+[Open the READ DER prototype](https://read-der-system-rpfi.vercel.app/)
+
+This is an academic demonstration, not an official university service. Authentication, OTP and QR check-in are simulated.
+
 ## Proposed System Features
 
 - User authentication and one-time code verification
@@ -16,6 +22,15 @@ READ DER is an academic system analysis and design project aimed at improving gr
 - QR code check-in and booking history management
 - Room information and status management
 - Usage statistics and reporting
+
+## Prototype Interface
+
+| Student interface | Staff interface |
+| --- | --- |
+| Login and mock OTP verification | Staff dashboard |
+| Room search and availability | Room information and status management |
+| Booking confirmation and E-ticket | Reservation review and approval |
+| Booking history and profile | Usage analytics and reporting |
 
 ## System Overview
 
@@ -53,10 +68,22 @@ The project provided academic practice in:
 - Considering authentication, role-based access and booking validation during system design.
 - Collaborating on consistent system documentation within a team.
 
+## Security Considerations
+
+The prototype illustrates authentication and separation of student and staff workflows. These are design concepts, not verified production security controls.
+
+For a production implementation, recommended controls include server-side authorization, secure password storage or institutional identity integration, expiring single-use OTPs and check-in tokens, rate limiting, audit logging, and transactional booking validation to prevent overlapping reservations. Personal data should be minimized and protected.
+
+## Technology and Deployment
+
+- Design: draw.io, UML, DFD and requirements analysis.
+- Prototype hosting: Vercel.
+- Application framework and backend stack: not verified; source code is not included in this documentation repository.
+
 ## Project Website
 
 [READ DER](https://read-der-system-rpfi.vercel.app/)
 
 ## Project Scope
 
-This portfolio documents a team academic project. Proposed features do not necessarily represent production-ready implementation. Original design documents may contain areas for further refinement.
+This portfolio documents a team academic project. Proposed features do not necessarily represent production-ready implementation. Original design documents may contain areas for further refinement. Real identity integration, QR validation, persistence, and production security testing have not been verified. This repository contains academic documentation rather than the application source code.
