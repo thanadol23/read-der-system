@@ -32,6 +32,74 @@ This is an academic demonstration, not an official university service. Authentic
 | Booking confirmation and E-ticket | Reservation review and approval |
 | Booking history and profile | Usage analytics and reporting |
 
+## Prototype Screenshots
+
+### Authentication
+
+#### Login
+
+![Login](./login.webp)
+
+#### Mock OTP Verification
+
+![Mock OTP Verification](./otp-verification.webp)
+
+### Student Interface
+
+#### Student Dashboard
+
+![Student Dashboard](./homepage.webp)
+
+#### Room Search
+
+![Room Search](./room-search.webp)
+
+#### Room Details
+
+![Room Details](./room-details.webp)
+
+#### Booking Confirmation
+
+![Booking Confirmation](./booking-confirmation.webp)
+
+#### My Bookings
+
+![My Bookings](./my-bookings.webp)
+
+#### E-Ticket (Simulated QR Check-in)
+
+![E-Ticket (Simulated QR Check-in)](./e-ticket.webp)
+
+#### Booking History
+
+![Booking History](./booking-history.webp)
+
+#### Student Profile
+
+![Student Profile](./student-profile.webp)
+
+### Staff Interface
+
+#### Staff Dashboard
+
+![Staff Dashboard](./staff-dashboard.webp)
+
+#### Room Management
+
+![Room Management](./room-management.webp)
+
+#### Reservation Management
+
+![Reservation Management](./reservation-management.webp)
+
+#### Library Analytics
+
+![Library Analytics](./library-analytics.webp)
+
+#### Staff Profile
+
+![Staff Profile](./staff-profile.webp)
+
 ## System Overview
 
 ![System Overview](system-overview.webp)
